@@ -163,7 +163,7 @@ def page(path, title, body, now):
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Space+Grotesk:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icons/7.2.3/css/flag-icons.min.css">
 <link rel="stylesheet" href="{root}style.css">
-<header><a href="{root}{INDEX or './'}">Harry Burr’s countries</a><nav><a href="{root}calendar/{INDEX}">Calendar</a><a href="{root}statistics/{INDEX}">Statistics</a><a href="{root}faqs/{INDEX}">FAQs</a></nav></header><main>{body}</main>
+<header><a href="{root}{INDEX or './'}">Harry Burr’s countries</a><nav><a href="{root}calendar/{INDEX}">Calendar</a><a href="{root}statistics/{INDEX}">Statistics</a><a href="{root}faqs/{INDEX}">FAQs</a><a href="https://harryburr.com">My website</a></nav></header><main>{body}</main>
 <footer>Last updated {now}</footer></html>""", encoding="utf-8")
 
 def dropdown(i, label, options):
